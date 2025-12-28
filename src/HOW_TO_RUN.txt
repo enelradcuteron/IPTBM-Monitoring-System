@@ -1,0 +1,84 @@
+═══════════════════════════════════════════════════════════
+  IPTBM Vue.js Project - HOW TO RUN
+═══════════════════════════════════════════════════════════
+
+⚠️  IMPORTANT: DO NOT OPEN index.html DIRECTLY!
+
+This is a Vue.js application. You MUST use the development server.
+
+═══════════════════════════════════════════════════════════
+  STEP-BY-STEP INSTRUCTIONS
+═══════════════════════════════════════════════════════════
+
+1. OPEN VISUAL STUDIO CODE
+   - Open this project folder in VS Code
+   - File → Open Folder → Select this project
+
+2. OPEN TERMINAL IN VS CODE
+   - Press: Ctrl+` (Windows/Linux) or Cmd+` (Mac)
+   - Or: Menu → Terminal → New Terminal
+
+3. INSTALL DEPENDENCIES (First time only!)
+   Type in terminal:
+   
+   npm install
+   
+   Press Enter and wait (1-2 minutes)
+
+4. START THE SERVER
+   Type in terminal:
+   
+   npm run dev
+   
+   Press Enter
+
+5. OPEN YOUR BROWSER
+   Go to: http://localhost:5173
+   
+   Or Ctrl+Click the link shown in the terminal
+
+═══════════════════════════════════════════════════════════
+  WHAT YOU SHOULD SEE
+═══════════════════════════════════════════════════════════
+
+✅ Blue gradient header "IPTBM Monitoring System"
+✅ Styled navigation bar
+✅ White cards showing IP applications
+✅ Search and filter controls
+✅ Professional university design
+
+═══════════════════════════════════════════════════════════
+  WHAT YOU'RE SEEING NOW (PROBLEM)
+═══════════════════════════════════════════════════════════
+
+❌ Plain black text on white background
+❌ No styling or colors
+❌ URL starts with "file:///"
+
+This means you opened index.html directly.
+You need to use the dev server instead!
+
+═══════════════════════════════════════════════════════════
+  QUICK COMMANDS
+═══════════════════════════════════════════════════════════
+
+Install (first time):    npm install
+Start server:           npm run dev
+Stop server:            Press Ctrl+C in terminal
+Build production:       npm run build
+
+═══════════════════════════════════════════════════════════
+  NEED HELP?
+═══════════════════════════════════════════════════════════
+
+See these files:
+- START_HERE.md          → Beginner setup guide
+- TROUBLESHOOTING.md     → Common problems & solutions
+- VS_CODE_SETUP.md       → VS Code configuration
+- README.md              → Complete documentation
+
+═══════════════════════════════════════════════════════════
+
+Remember: Always use "npm run dev" to run the application!
+
+═══════════════════════════════════════════════════════════
